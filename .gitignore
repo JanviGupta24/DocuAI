@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Secrets — NEVER commit real values
+.env
+.env.*
+!.env.example
+
+# Private keys
+*.pem
+*.key
+id_rsa
+id_ed25519
+*.p12
+secrets/
+
+# Build output
+dist/
+build/
+out/
+.next/
+*.tsbuildinfo
+
+# Logs & coverage
+*.log
+coverage/
+.nyc_output/
+.pytest_cache/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# FAISS indexes (large binary files)
+*.faiss
+*.pkl
+indexes/
