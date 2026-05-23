@@ -39,3 +39,6 @@ Thumbs.db
 *.faiss
 *.pkl
 indexes/
+
+# MongoDB data dumps
+mongodb_data/
