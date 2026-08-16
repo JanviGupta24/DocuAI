@@ -484,7 +484,7 @@ This project is licensed under the ISC License.
 ---
 
 <p align="center">
-  <strong>Built with ❤️ by <a href="https://github.com/your-username">Tushar</a></strong>
+  <strong>Built with ❤️ by <a href="https://github.com/your-username">Janvi Gupta</a></strong>
   <br/>
   <sub>If this project helped you, consider giving it a ⭐</sub>
 </p>
